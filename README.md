@@ -1,8 +1,8 @@
 #The perfect space where to drop the medicine for society ANTHROPOLOGY
 
 INTRODUCTION
-DLTI is a firm that carries the name of one of the best Anthropologists this world had. In loving carrying memmory of Tony
-At DLTI we've been on the mission of docummenting the evolution of the homosaphiens as Anthropology is the science that studies
+DLTI is a firm that carries the name of one of the best Anthropologists this world had. In loving carrying memory of Tony
+At DLTI we've been on the mission of documenting the evolution of the homosaphiens as Anthropology is the science that studies
 mankind it's evolution and how the human element interacts and adapts to it's environments as the course of the macroverse takes it's course
 as we evolve through the journey of life. 
                                                 -Tony Dela Torre Herrera
